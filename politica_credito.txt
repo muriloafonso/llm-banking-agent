@@ -1,0 +1,23 @@
+NORMATIVA INTERNA DE CONCESSÃO E REVISÃO DE CRÉDITO - BANCO DIGITAL
+Vigência: 2026 - Uso Interno Exclusivo
+
+1. DIRETRIZES GERAIS DE APROVAÇÃO
+A concessão ou aumento de limite de crédito no Banco Digital está condicionada à análise simultânea do comportamento financeiro, score de crédito e segmento de atuação do cliente. 
+Qualquer aprovação requer um score de crédito interno mínimo de 600 pontos. Clientes com score entre 600 e 699 estão sujeitos a aprovações parciais, enquanto scores acima de 700 permitem a aplicação do teto máximo de limite do segmento.
+
+2. SEGMENTAÇÃO E LIMITES MÁXIMOS
+2.1. Segmento Standard: Clientes com renda comprovada de até R$ 5.999,99. O limite total de crédito concedido (somando cartões e limite de conta) não pode ultrapassar 3 vezes a renda mensal comprovada do cliente.
+2.2. Segmento Prime: Clientes com renda comprovada igual ou superior a R$ 6.000,00. O limite máximo de crédito pode atingir até 5 vezes a renda mensal comprovada. 
+2.3. Tempo de Relacionamento: Independentemente do segmento, clientes com menos de 1 ano de relacionamento com o Banco Digital possuem um teto inegociável de R$ 10.000,00 de limite de crédito.
+
+3. FATORES DE RISCO E VETOS AUTOMÁTICOS (RED FLAGS)
+Para manter a saúde da carteira e controlar parâmetros de risco, incluindo a mitigação de LGD (Loss Given Default), os seguintes cenários geram negativa automática de aumento de limite, sobrepondo-se a qualquer regra de segmento:
+3.1. Inadimplência: Ocorrência de qualquer atraso no pagamento de faturas ou parcelas nos últimos 6 meses.
+3.2. Consumo de Limite de Cartão: Clientes que atualmente utilizam mais de 80% do limite total do seu cartão de crédito são classificados como risco de superendividamento. É proibido conceder aumento de limite até que a exposição seja reduzida.
+3.3. Uso de Cheque Especial: O uso contínuo do limite da conta corrente (cheque especial) por mais de 15 dias consecutivos nos últimos 30 dias bloqueia novas concessões.
+
+4. EXCEÇÕES E APROVAÇÕES PARCIAIS
+Se um cliente solicitar um aumento que ultrapasse o limite máximo permitido pelo seu segmento ou renda, o sistema não deve negar o pedido de imediato, mas sim realizar uma "Aprovação Parcial". Na aprovação parcial, o sistema deve conceder o valor máximo possível dentro da política (ex: aprovar apenas os 3x a renda permitidos).
+
+5. FLUXO DE COMPROVAÇÃO DE RENDA
+Caso o sistema identifique que a renda cadastrada não suporta o pedido, o assistente virtual deve informar ao cliente sobre a negativa por insuficiência de margem e orientar o envio de um comprovante de renda atualizado (holerite ou declaração de imposto de renda) via aplicativo na seção "Meus Dados".
