@@ -19,7 +19,7 @@ Manter vetores em memória RAM utilizando arrays (`numpy`) é viável apenas par
 No ecossistema deste projeto, empregamos o **ChromaDB** como nosso *Vector Database* persistente. 
 
 ### Benefícios do Vector DB na Arquitetura:
-1. **Índices de Busca Aproximada (ANN - Approximate Nearest Neighbors):** Bancos como o Chroma implementam algoritmos avançados como o **HNSW** (Hierarchical Navigable Small World). Isso permite que a busca por vetores similares ocorra em tempo logarítmico ($O(\log N)$), viabilizando consultas em frações de segundo mesmo com milhões de documentos indexados.
+1. **Índices de Busca Aproximada (ANN - Approximate Nearest Neighbors):** Bancos como o Chroma implementam algoritmos avançados como o **HNSW** (Hierarchical Navigable Small World). Isso permite que a busca por vetores similares ocorra em tempo logarítmico $(O(\log N))$, viabilizando consultas em frações de segundo mesmo com milhões de documentos indexados.
 2. **Persistência em Disco:** Os embeddings e metadados são salvos no armazenamento não volátil. Reiniciar o agente não exige o recálculo custoso (em GPU/CPU) das matrizes numéricas.
 3. **Filtragem por Metadados:** Juntamente com a similaridade geométrica, o banco permite filtros SQL-like (ex: `where={"source": "politica_credito_2026.pdf"}`), focando a busca do LLM apenas nos documentos estritamente necessários para aquela sessão.
 
