@@ -7,11 +7,11 @@ Assim como algoritmos de *boosting* constroem árvores de decisão fracas/especi
 ## Especialização e Paralelismo I/O
 
 O módulo `Orchestrator` divide o contexto do cliente em três instâncias simultâneas:
-* **Analista de Risco:** Avalia exclusivamente *features* de degradação, como uso rotativo do limite (exposição), ênfase em *Loss Given Default* (LGD) e atrasos de pagamento.
+* **Analista de Risco:** Avalia exclusivamente *features* de degradação, como uso rotativo do limite (exposição) e atrasos de pagamento.
 * **Analista de Perfil:** Avalia o potencial intrínseco, focando no *score* de crédito interno e no valor do ciclo de vida (*Lifetime Value*) do relacionamento.
 * **Analista de Política:** O motor de conformidade. Verifica tetos operacionais restritos (ex: limite máximo em função do multiplicador de renda).
 
-Ao utilizar `asyncio.gather`, a latência da rede não é somada ($T_{total} = \max(T_1, T_2, T_3)$), mantendo o tempo de inferência dentro de SLAs aceitáveis para produção.
+Ao utilizar `asyncio.gather`, a latência da rede não é somada $(T_{total} = \max(T_1, T_2, T_3))$, mantendo o tempo de inferência dentro de SLAs aceitáveis para produção.
 
 ## O Mecanismo de Consenso (O Árbitro)
 
